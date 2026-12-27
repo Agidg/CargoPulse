@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- %125 / %150 ekran ölçeğinde yerleşim bozulmasın: ölçeklemeyi Windows yapar. -->
+    <ApplicationHighDpiMode>DpiUnawareGdiScaled</ApplicationHighDpiMode>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Yalnızca kullanılan DevExpress parçaları: tablo, yan menü ve form kontrolleri, önizleme, XtraReport. -->
+    <PackageReference Include="DevExpress.Win.Grid" Version="26.1.7" />
+    <PackageReference Include="DevExpress.Win.Navigation" Version="26.1.7" />
+    <PackageReference Include="DevExpress.Win.Printing" Version="26.1.7" />
+    <PackageReference Include="DevExpress.Reporting.Core" Version="26.1.7" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CargoPulse.Core\CargoPulse.Core.csproj" />
+  </ItemGroup>
+
+</Project>
